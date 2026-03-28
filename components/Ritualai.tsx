@@ -6,13 +6,22 @@ const morning = [
   { t:"06:30", txt:"Tyla. Jokių telefonų. Tiesiog egzistavimas." },
 ];
 const daily = [
-  { icon:"☀", t:"Rytinis Apsivalymas",    txt:"Prieš atidarant telefoną: &bdquo;Ar man reikia žinoti tai, kas ten?" Dažniausiai — ne." },
-  { icon:"🍵", t:"Pietų Kontempliacija",   txt:"Valgyti ramiai, be ekrano, be sprendimų. Tik maistas ir buvimas." },
-  { icon:"⚖", t:"Popietinis Filtras",      txt:"Kiekvienai užduočiai: &bdquo;Ar tai mano reikalas? Ar tai reikia dabar?" Eliminuoti atitinkamai." },
-  { icon:"🌙", t:"Vakarinis Išjungimas",   txt:"20:00 — oficialus pasaulio gelbėjimo atidėjimas. Uždaryti viską ir pasakyti &bdquo;rytoj" be kaltės." },
-  { icon:"📱", t:"Šventasis &bdquo;Seen"",       txt:"Perskaityti žinutę ir atrašyti tik tada, kai tam yra vidinių resursų. Arba niekada." },
-  { icon:"🛋", t:"Didysis Horizontalumas", txt:"Savaitinis ritualas: visiškai nenaudinga veikla. Ne poilsis. Tiesiog buvimas." },
+  { icon:"sun", t:"Rytinis Apsivalymas",    txt:"Prieš atidarant telefoną: Ar man reikia žinoti tai, kas ten? Dažniausiai — ne." },
+  { icon:"tea", t:"Pietų Kontempliacija",   txt:"Valgyti ramiai, be ekrano, be sprendimų. Tik maistas ir buvimas." },
+  { icon:"scl", t:"Popietinis Filtras",     txt:"Kiekvienai užduočiai: Ar tai mano reikalas? Ar tai reikia dabar? Eliminuoti atitinkamai." },
+  { icon:"moo", t:"Vakarinis Išjungimas",   txt:"20:00 — oficialus pasaulio gelbėjimo atidėjimas. Uždaryti viską ir pasakyti rytoj be kaltės." },
+  { icon:"phn", t:"Šventasis Seen",         txt:"Perskaityti žinutę ir atrašyti tik tada, kai tam yra vidinių resursų. Arba niekada." },
+  { icon:"sof", t:"Didysis Horizontalumas", txt:"Savaitinis ritualas: visiškai nenaudinga veikla. Ne poilsis. Tiesiog buvimas." },
 ];
+
+function getIcon(key: string): string {
+  if (key === "sun") return "\u2600\ufe0f";
+  if (key === "tea") return "\u2615";
+  if (key === "scl") return "\u2696\ufe0f";
+  if (key === "moo") return "\u{1F319}";
+  if (key === "phn") return "\u{1F4F1}";
+  return "\u{1F6CB}\ufe0f";
+}
 
 export default function Ritualai() {
   return (
@@ -23,8 +32,6 @@ export default function Ritualai() {
           <h2 className="cinzel text-5xl md:text-7xl font-light text-[var(--star)]">Ritualai</h2>
           <div className="gold-line mt-6" />
         </div>
-
-        {/* Morning */}
         <div className="mb-20 reveal">
           <div className="flex items-baseline gap-6 mb-10">
             <h3 className="cinzel text-2xl font-light text-[var(--star)]">Rytinė Liturgija</h3>
@@ -39,13 +46,11 @@ export default function Ritualai() {
             ))}
           </div>
         </div>
-
-        {/* Grid */}
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
           {daily.map((r, i) => (
             <div key={r.t} className="cosmic-border p-8 reveal group transition-all duration-500"
               style={{background:"rgba(13,21,48,0.35)", transitionDelay:`${i*80}ms`}}>
-              <span className="text-3xl block mb-4">{r.icon}</span>
+              <span className="text-3xl block mb-4">{getIcon(r.icon)}</span>
               <h4 className="cinzel text-lg font-light text-[var(--star)] mb-3 group-hover:text-[var(--gold)] transition-colors duration-400">{r.t}</h4>
               <p className="text-xs font-light text-[var(--mist)] leading-relaxed">{r.txt}</p>
             </div>

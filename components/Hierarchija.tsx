@@ -1,10 +1,10 @@
 const ranks = [
-  { r:"I",   title:"Naujokas",                   latin:"Novitius",               dots:1, desc:"Žino, kad stresas kenkia, bet dar neišmoko ignoruoti." },
-  { r:"II",  title:"Praktikuojantysis",           latin:"Practicus",              dots:2, desc:"Reguliariai sako &bdquo;ne" be paaiškinimų." },
-  { r:"III", title:"Adeptas",                     latin:"Adeptus",                dots:3, desc:"Mato dramą ir sąmoningai praeina pro šalį." },
-  { r:"IV",  title:"Setoistinis Vienuolis",       latin:"Monachus Setoisticus",   dots:4, desc:"Žinutė skaityta. Atsakyta, kai buvo noro." },
-  { r:"V",   title:"Didysis Ramybės Saugotojas",  latin:"Custos Magnus Quietis",  dots:5, desc:"Niekada nedalyvauja susirinkimuose, kurie galėjo būti laiškai." },
-  { r:"VI",  title:"Šventasis",                   latin:"Sanctus",                dots:6, desc:"Paskutinį kartą susistresavo — neprisimena kada." },
+  { r:"I",   title:"Naujokas",                  latin:"Novitius",              dots:1, desc:"Žino, kad stresas kenkia, bet dar neišmoko ignoruoti." },
+  { r:"II",  title:"Praktikuojantysis",          latin:"Practicus",             dots:2, desc:"Reguliariai sako ne be paaiškinimų." },
+  { r:"III", title:"Adeptas",                    latin:"Adeptus",               dots:3, desc:"Mato dramą ir sąmoningai praeina pro šalį." },
+  { r:"IV",  title:"Setoistinis Vienuolis",      latin:"Monachus Setoisticus",  dots:4, desc:"Žinutė skaityta. Atsakyta, kai buvo noro." },
+  { r:"V",   title:"Didysis Ramybės Saugotojas", latin:"Custos Magnus Quietis", dots:5, desc:"Niekada nedalyvauja susirinkimuose, kurie galėjo būti laiškai." },
+  { r:"VI",  title:"Šventasis",                  latin:"Sanctus",               dots:6, desc:"Paskutinį kartą susistresavo — neprisimena kada." },
 ];
 
 export default function Hierarchija() {
@@ -16,7 +16,6 @@ export default function Hierarchija() {
           <h2 className="cinzel text-5xl md:text-7xl font-light text-[var(--star)]">Hierarchija</h2>
           <div className="gold-line mt-6" />
         </div>
-
         <div className="space-y-3">
           {ranks.slice().reverse().map((r, i) => {
             const w = Math.min(45 + i * 10, 100);

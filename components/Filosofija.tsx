@@ -1,11 +1,11 @@
 const pillars = [
-  { n: "I",   icon: "✦", title: "Kosmologija",         color: "#c4a96b",
-    text: "Pradžioje nebuvo nieko — ir tai buvo labai gerai. Tada kažkas susijaudino ir atsirado Visata. Žmogus atsirado kaip Visatos bandymas suprasti savo klaidą ir nuspręsti: &bdquo;Ai, bus gerai."" },
-  { n: "II",  icon: "◎", title: "Šventasis Egoizmas",   color: "#7aad8f",
-    text: "Tavo pirmoji ir vienintelė pareiga esi tu pats. Ne iš savanaudiškumo — iš išminties. Negalima pilti iš tuščio indo. Pirmiausia užpildyk savą." },
-  { n: "III", icon: "◈", title: "Tefloninė Sąmonė",    color: "#a8b8d0",
-    text: "Svetima kritika nuslysta nepalikdama žymių. Ne abejingumas — tai dvasinė apsauga. Kiekvienas yra savo paties streso kalvis. Svetimos problemos — svetimi batai." },
-  { n: "IV",  icon: "❋", title: "Setoistinė Nirvana",  color: "#c4a96b",
+  { n: "I",   icon: "\u2605", title: "Kosmologija",        color: "#c4a96b",
+    text: "Pradžioje nebuvo nieko ir tai buvo labai gerai. Tada kažkas susijaudino ir atsirado Visata. Žmogus atsirado kaip Visatos bandymas suprasti savo klaidą ir nuspręsti: Ai, bus gerai." },
+  { n: "II",  icon: "\u25CB", title: "Šventasis Egoizmas",  color: "#7aad8f",
+    text: "Tavo pirmoji ir vienintelė pareiga esi tu pats. Ne iš savanaudiškumo, o iš išminties. Negalima pilti iš tuščio indo. Pirmiausia užpildyk savą." },
+  { n: "III", icon: "\u25A1", title: "Tefloninė Sąmonė",   color: "#a8b8d0",
+    text: "Svetima kritika nuslysta nepalikdama žymių. Ne abejingumas, tai dvasinė apsauga. Kiekvienas yra savo paties streso kalvis. Svetimos problemos yra svetimi batai." },
+  { n: "IV",  icon: "\u2665", title: "Setoistinė Nirvana", color: "#c4a96b",
     text: "Laimė nėra kova. Ji ateina kai nustoji sukti galvą dėl nesąmonių ir leidi sau tiesiog būti. Nirvaną galima pasiekti dabar. Ant sofos." },
 ];
 
@@ -18,7 +18,6 @@ export default function Filosofija() {
           <h2 className="cinzel text-5xl md:text-7xl font-light text-[var(--star)] mb-6">Filosofija</h2>
           <div className="gold-line" />
         </div>
-
         <div className="grid md:grid-cols-2 gap-6">
           {pillars.map((p, i) => (
             <div key={p.n} className="cosmic-border p-10 reveal group transition-all duration-700"
@@ -38,12 +37,11 @@ export default function Filosofija() {
             </div>
           ))}
         </div>
-
         <blockquote className="mt-20 text-center reveal">
           <p className="text-2xl md:text-3xl italic font-light text-[var(--mist)] max-w-2xl mx-auto leading-relaxed"
             style={{fontFamily:"Raleway"}}>
-            &bdquo;Pasaulis sukosi iki tavęs. Suksis po tavęs.<br/>
-            <span className="text-[var(--gold)]">Tavo užduotis — gerai praleisti laiką tarp tų dviejų faktų."</span>
+            Pasaulis sukosi iki tavęs. Suksis po tavęs.{" "}
+            <span className="text-[var(--gold)]">Tavo užduotis — gerai praleisti laiką tarp tų dviejų faktų.</span>
           </p>
           <footer className="mt-6 mono text-[10px] tracking-widest uppercase text-[var(--sage)]">
             — Setoizmo Pirmasis Postularas
