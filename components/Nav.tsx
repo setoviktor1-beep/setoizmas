@@ -2,11 +2,13 @@
 import { useState, useEffect } from "react";
 
 const links = [
+  { href: "#kosmologija", label: "Kosmologija" },
   { href: "#filosofija", label: "Filosofija" },
   { href: "#desniaj", label: "Dėsniai" },
   { href: "#pastorius", label: "Pastorius" },
   { href: "#ritualai", label: "Ritualai" },
   { href: "#hierarchija", label: "Hierarchija" },
+  { href: "#evangelijos", label: "Evangelijos" },
 ];
 
 export default function Nav() {
